@@ -1,0 +1,28 @@
+#include<stdio.h>
+int main(){
+
+float weight,height,bmi;
+
+printf("Enter Weight in kg");
+scanf("%f",&weight);
+
+printf("Enter height in meter)"
+scanf("%f",&height);
+
+bmi= weight/(height*height);
+printf("bmi=%.2f" ,bmi);
+
+if (bmi<18.5)
+printf("underweight");
+
+else if (bmi<25)
+printf("normal");
+
+else if(bmi<30)
+printf("overweight");
+
+else
+printf("obese");
+return 0;
+}
+

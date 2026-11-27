@@ -1,0 +1,29 @@
+#include<stdio.h>
+int main(){
+
+int a,b,c;
+
+printf("3 sides");
+scanf("%d %d %d" ,&a ,&b ,&c);
+
+if(a+b>c && a+c >b && b+c >a){
+if(a==b){
+if(b==c){
+printf("Equilaterial");
+}
+else{
+if (b==c || a==c){
+printf("Isosceles");
+}
+else{
+printf("scalene");
+}
+}
+}
+else {
+printf("Not a valid triangle");
+}
+return 0;
+}
+
+-
